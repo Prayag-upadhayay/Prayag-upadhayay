@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Hi, I'm Prayag
 
-<!--
-**Prayag-upadhayay/Prayag-upadhayay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Full Stack Developer | AI Enthusiast
 
-Here are some ideas to get you started:
+I'm a Full Stack Developer with experience building scalable web applications, AI-powered solutions, and modern SaaS products using React.js, Node.js, NestJS, MongoDB, and AI technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 Passionate about solving complex problems, developing high-performance applications, and exploring the latest advancements in AI and software engineering.
+
+🔹 Building scalable products
+🔹 Exploring AI & LLM technologies
+🔹 Continuously learning and improving
+🔹 Turning ideas into impactful solutions
+
+⭐ Always building, learning, and innovating.
